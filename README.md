@@ -6,8 +6,3 @@ Actualmente existe mucha gente que emprende en el Ecuador en la venta de comida 
 * Jordy Cepeda (@usuario-github) - Rol
 * Daniel Estrada (@KnielOutis-github) - Rol (ej. Diseño / Base de datos)
 
-## Estructura de carpetas
-├── src/         # Código fuente o archivos principales
-├── docs/        # Documentación, informes y diagramas
-├── assets/      # Imágenes o recursos multimedia
-└── README.md    # Información general del proyecto
