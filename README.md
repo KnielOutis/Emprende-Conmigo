@@ -223,5 +223,7 @@ Razones de la Elección frente a Cascada y Espiral
 
  DIAGRAMAS REPRESENTADOS EN DRAW.IO
  https://app.diagrams.net/#G1VvLbPmNNXU81_k81iUsfTRbC8BlOdu5k#%7B%22pageId%22%3A%22YVVZSVQVmIw_mYGWQTBW%22%7D
+ Actividad en FIGMA
+ https://www.figma.com/design/gntFeXgYPeNQzBbdREH2gv/Proyecto-Emprende-Conmigo?node-id=2-9&t=LnZjhmTDYaaE8GYn-1
  
 
