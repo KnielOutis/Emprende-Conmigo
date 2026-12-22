@@ -3,7 +3,7 @@ Proyecto basado en ayudar a emprendedores tanto pequeños, micro y grandes en la
 Actualmente existe mucha gente que emprende en el Ecuador en la venta de comida ya que en algún punto a todos nos da ganas de alimentarnos entonces es algo muy factible pero como ir más allá de las ventas ambulantes o como mejorar nuestros emprendimientos, así que decidimos darle un plus a esa gente que trabaja, emprende busca la madera de salir adelante atreves de esta herramienta que será nuestra app.
 ## Integrantes
 * Estaban Rodriguez (@ejbrodriguez-afk-github) - Rol ( Base de datos, etc)
-* Jordy Cepeda (@usuario-github) - Rol (Diseño, Estudio, Analista de información costo beneficio,ect)
+* Jordy Cepeda (@jaycepeda-artgithub) - Rol (Lider,Diseño, Estudio, Analista de información costo beneficio,ect)
 * Daniel Estrada (@KnielOutis-github) - Rol (Diseño, Estudio de factibilidad,etc)
 
 
@@ -219,4 +219,9 @@ Razones de la Elección frente a Cascada y Espiral
 2.	Proporcionalidad de Costos y Riesgos (vs. Espiral): El modelo en Espiral está diseñado para sistemas críticos de gran envergadura (banca, aeronáutica, grandes corporaciones) donde el análisis exhaustivo de riesgos en cada ciclo eleva considerablemente los costos y tiempos de gestión. Para un proyecto enfocado en microemprendedores con presupuesto acotado, el modelo Espiral resulta excesivamente burocrático y costoso.
 3.	Adaptabilidad al Entorno Cambiante de Ecuador: Factores externos en el país (cambios en reglas tributarias del RIMPE, variaciones bruscas de precios de insumos, crisis energéticas o restricciones de horarios por seguridad) exigen ajustar prioridades rápidamente. Ágil permite reordenar el Product Backlog entre Sprints sin detener el desarrollo ni rehacer documentación extensa.
 (Gemini IA, 2026)
+
+
+ DIAGRAMAS REPRESENTADOS EN DRAW.IO
+ https://app.diagrams.net/#G1VvLbPmNNXU81_k81iUsfTRbC8BlOdu5k#%7B%22pageId%22%3A%22YVVZSVQVmIw_mYGWQTBW%22%7D
+ 
 
